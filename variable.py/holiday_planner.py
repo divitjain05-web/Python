@@ -6,6 +6,7 @@ print("Step 1: Pick your holiday type")
 print("  1 - Beach Holiday")
 print("  2 - Mountain Holiday")
 print()
+
 choice = int(input("Enter 1 or 2: "))
 print()
 if choice == 1:
